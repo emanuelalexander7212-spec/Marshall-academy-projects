@@ -1,15 +1,58 @@
 
-# Marshall Academy Cyber IT - My Portfolio
+# 🚀 Marshall Academy Cyber IT - Portfolio
 
-Hi 👋, I'm Emanue Alexander RIvera Castaneda, a 10th grade student in Fairfax County Public Schools.
+Hi 👋, I'm Emanuel Alexander Rivera Castaneda, a 10th grade student in Fairfax County Public Schools.
 
-I have been accepted into the **Marshall Governor's STEM Academy** (Cyber: Information Technology) for the 2026-2027 school year.
+🎓 Accepted into the Marshall Governor's STEM Academy  
+💻 Focus: Cybersecurity & Information Technology  
+📅 School Year: 2026–2027  
 
-This repository will contain:
-- Labs and projects from the Academy
-- Work toward CompTIA IT Fundamentals and A+ certifications
-- Notes, scripts, and system/network configurations
+---
 
-Goal: Build a strong portfolio for a Bachelor's degree in Computer Science (path: NOVA → GMU or Virginia Tech).
+## 📌 About This Repository
+This repository documents my journey through the Cyber IT program. It includes hands-on work, projects, and technical growth as I develop real-world IT and programming skills.
 
-Welcome to my progress!
+---
+
+## 🛠️ What You'll Find Here
+- 🧪 Labs and Academy Projects  
+- 💻 Scripts and Coding Exercises  
+- 🌐 Networking & System Configurations  
+- 📝 Notes and Study Materials  
+- 🔐 Cybersecurity Fundamentals  
+
+---
+
+## 🎯 Certifications Goal
+- CompTIA IT Fundamentals (ITF+)  
+- CompTIA A+  
+
+---
+
+## 🗂️ Repository Structure
+/projects → Academy and personal projects  
+/labs → Hands-on technical labs  
+/notes → Study notes and summaries  
+/scripts → Code and automation  
+
+---
+
+## 🎓 Future Path
+My goal is to pursue a Bachelor's degree in Computer Science:
+
+NOVA → GMU or Virginia Tech
+
+---
+
+## 📈 Mission
+To build a strong, real-world portfolio that demonstrates my skills in IT, cybersecurity, and programming.
+
+---
+
+## 👤 Author
+Emanuel Rivera
+
+---
+
+## 🔥 Progress
+Always learning. Always building.
